@@ -43,7 +43,7 @@
         
         ```bash
         conda activate open-webui
-        pip install mcp-server-ansible-aap
+        pip install mcp 
         ```
         
 2.  **编写MCP服务配置文件**
